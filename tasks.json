@@ -1,17 +1,1 @@
-[
-    {
-        "id": 1,
-        "title": "Paint",
-        "completed": true
-    },
-    {
-        "id": 3,
-        "title": "Study",
-        "completed": false
-    },
-    {
-        "id": 3,
-        "title": "learn",
-        "completed": false
-    }
-]
+[]
